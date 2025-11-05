@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript in the HTML page</h1>
+<form>
+    num1: <input type="text" name="num1" /> <br>
+    num2: <input type="text" name="num2" /> <br>
+    sum: <input disabled type="text" name="sum" /> <br>
+    <input type="button" value="Sum" onclick="calcSum()" />
+</form>
+<script>
+    function calcSum () {
+        let num1 = Number(document.querySelector("input[name='num1']").value);
+        let num2 = Number(document.querySelector("input[name='num2']").value);
+        let result = document.querySelector("input[name='sum']");
+        result.value = num1 + num2;
+        console.log('work')
+}
+</script>
+</body>
+</html>
